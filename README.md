@@ -1,7 +1,7 @@
 # Chachole Alemu Tessema
 
 **Audio Evaluation & AI Data Annotation Specialist**
-Addis Ababa, Ethiopia | alemucachole@gmail.com | +251 777 494 178
+Addis Ababa, Ethiopia | chacholealemutess@gmail.com | +251 777 494 178
 
 ---
 
