@@ -7,7 +7,7 @@ Addis Ababa, Ethiopia | chacholealemutess@gmail.com | +251 777 494 178
 
 ## About
 
-Detail-oriented Computer Science graduate (CGPA 3.80) and native Amharic speaker with fluent English. I specialize in audio and music evaluation, speech and transcription review, and AI data annotation and QA. I follow detailed guidelines to deliver accurate, consistent results.
+Detail-oriented Computer Science student native Amharic speaker with fluent English. I specialize in audio and music evaluation, speech and transcription review, and AI data annotation and QA. I follow detailed guidelines to deliver accurate, consistent results.
 
 Available for remote and international freelance projects, 20-30 hours per week (East Africa Time, UTC+3).
 
