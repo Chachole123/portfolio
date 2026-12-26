@@ -45,12 +45,6 @@ Available for remote and international freelance projects, 20-30 hours per week 
 
 ---
 
-## Education
-
-**BSc in Computer Science**, Wachemo University, Ethiopia (2017-2021), CGPA 3.80
-
----
-
 ## Languages
 
 - Amharic: Native
